@@ -1,0 +1,12 @@
+- Transfer your data to this Mac -> Set up as new
+- Accessibility -> Not now
+- Create a Mac account -> Don't allow password to be reset by Apple account
+- Sign in to your Apple account -> Set up later
+- Disable location services
+- Analytics -> Disable everything
+- Screen time -> Set up later
+- Apple intelligence -> Set up later
+- Disable Siri
+- Touch ID -> Set up later
+- Choose your look -> Dark
+- Update Mac automatically -> Continue (i.e. yes)
