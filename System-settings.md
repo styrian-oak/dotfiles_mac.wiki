@@ -1,8 +1,12 @@
-# Desktop & Dock
+# Desktop & dock
+## Desktop & stage manager
+- Click wallpaper to reveal desktop -> Only in stage manager
+
 ## Mission control
 - Disable: Automatically rearrange spaces based on most recent use
+- Hot corners -> Disable all
 
-# Privacy & Security
+# Privacy & security
 - Full disk access -> Enable for Terminal
 
 # Displays
