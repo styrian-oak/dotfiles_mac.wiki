@@ -9,3 +9,17 @@
 - According to the man page, system-wide config files are in `/etc/mpv` or `/usr/local/etc/mpv`
 - But after installing with Homebrew, the files don't exist
 - A directory was created under `~/.config/mpv`, but it is empty
+
+# GnuPG
+- `gnupg` needs `pinentry-mac` for the GUI password prompt
+- Tell `gnupg` to use `pinentry-mac`:
+```zsh
+echo "pinentry-program $(which pinentry-mac)" >> ~/.gnupg/gpg-agent.conf
+gpg-connect-agent reloadagent /bye
+```
+- Create GPG Key: `gpg --full-generate-key`
+    - Press `Enter` for default key type and `Enter` again for default elliptic curve
+    - Press `Enter` to prevent key from expiring
+    - The email doesn't actually have to exist
+
+[Source](https://alexnorell.com/post/set-up-gpg)
