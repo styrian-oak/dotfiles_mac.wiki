@@ -4,6 +4,8 @@
 2. Select profile -> Background -> Color & Effects -> RGB sliders -> (28,28,28) for Gruvbox with hard contrast
 
 # Firefox
+- Change default search engine
+
 ## Extensions
 ### uBlock
 - Choose a [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
