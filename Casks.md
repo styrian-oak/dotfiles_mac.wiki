@@ -4,6 +4,12 @@
 2. Select profile -> Background -> Color & Effects -> RGB sliders -> (28,28,28) for Gruvbox with hard contrast
 
 # Firefox
+## Extensions
+### uBlock
+- Choose a [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
+- [Enable](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) `AdGuard URL Tracking Protection`
+- Enable `EasyList/uBO - Cookie Notices`
+
 ## Arkenfox
 - State (client-side state) = data stored in the browser
 - If you need complete protection against stateless tracking (fingerprinting) use Tor
@@ -20,3 +26,8 @@
 - Close FF
 - Put `prefsCleaner.sh`, `updater.sh`, `user.js` and `user-overrides.js` into your profile folder
 - Run `updater.sh` then `prefsCleaner.sh`
+
+### 3. Maintain
+- Every time there is a new Arkenfox version or you change `user-overrides.js`, you must run `updater.sh` and `prefsCleaner.sh` (with FF closed)
+- Subscribe to Arkenfox's RSS feed
+- Don't wait on Arkenfox to update FF
