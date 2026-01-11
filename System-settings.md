@@ -1,4 +1,6 @@
 # Desktop & dock
+- Automatically hide and show the dock
+
 ## Desktop & stage manager
 - Click wallpaper to reveal desktop -> Only in stage manager
 
