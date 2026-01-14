@@ -23,3 +23,27 @@ gpg-connect-agent reloadagent /bye
     - The email doesn't actually have to exist
 
 [Source](https://alexnorell.com/post/set-up-gpg)
+
+# Pass
+## Explanation
+- Pass uses GPG; you have to have a key pair
+- See [GnuPG](https://github.com/styrian-oak/dotfiles_mac/wiki/Kegs#gnupg)
+- You can only view passwords when you have your private key
+- Each password is in a GPG-encrypted file
+- You can organize these into folder hierarchies like any normal file
+- Or copy them to another computer
+- They live in `~/.password-store`
+- The files can contain anything you want
+    - The `-c` option only copies the first line of the file
+- Pass can handle QR codes (see Luke Smith video)
+- You can synchronize the password store using Git
+
+## Commands
+- `pass init max@email.com`: create new password store
+    - The email is the ID of the GPG key
+    - It doesn't have to exist
+- `pass add <name>`: add new entry; you will be prompted for a password
+- `pass edit`: edit entry with default text editor
+- `pass generate <entry>`: generate strong password
+    - Use the `-n` flag for a password without symbols
+- `pass rm`: delete entry
