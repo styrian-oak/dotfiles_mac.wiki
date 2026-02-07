@@ -47,3 +47,14 @@ gpg-connect-agent reloadagent /bye
 - `pass generate <entry>`: generate strong password
     - Use the `-n` flag for a password without symbols
 - `pass rm`: delete entry
+
+# Vim
+## Spell check
+- `z=` to open suggestions
+- `zg` to add a word to the list of good words
+- `zug` to remove it again (it is actually commented out)
+- `zw` to put a word on the bad list (`zuw` to remove it)
+## Vim-plug
+- Once you have added a new plugin, restart Vim and enter `:PlugInstall`
+- `:PlugUpdate` updates or installs the plugins on the list
+- `:PlugClean` deletes plugins that are no longer on the list
