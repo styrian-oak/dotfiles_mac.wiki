@@ -10,6 +10,7 @@
 
 # Privacy & security
 - Full disk access -> Enable for Terminal
+- Enable FileVault
 
 # Displays
 - Night shift -> Schedule
