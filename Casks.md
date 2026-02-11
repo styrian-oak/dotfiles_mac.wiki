@@ -6,7 +6,7 @@
 - Cursor: vertical bar
 
 # Focus
-- Allow Focus to control Safari and system events
+- Allow Focus to control system events
 
 # Firefox
 - Change default search engine
