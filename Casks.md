@@ -17,10 +17,6 @@
 - [Enable](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) `AdGuard URL Tracking Protection`
 - Enable `EasyList/uBO - Cookie Notices`
 
-### LeechBlock
-- In block set options under advanced options:
-    - Prevent access to options, general options and `about:addons`
-
 ## Arkenfox
 - State (client-side state) = data stored in the browser
 - If you need complete protection against stateless tracking (fingerprinting) use Tor
