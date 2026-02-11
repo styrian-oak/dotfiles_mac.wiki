@@ -18,6 +18,9 @@
 # Displays
 - Night shift -> Schedule
 
+# Accessibility
+- Motion -> Reduce motion
+
 # Keyboard
 ## Keyboard shortcuts
 - `Cmd + L` for launchpad
