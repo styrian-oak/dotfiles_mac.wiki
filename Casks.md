@@ -5,6 +5,11 @@
 ---
 - Cursor: vertical bar
 
+# Finder
+- Settings:
+    - General: new windows should show the home directory
+    - Sidebar -> remove everything you don't want
+
 # Focus
 - Allow Focus to control Safari and system events
 
