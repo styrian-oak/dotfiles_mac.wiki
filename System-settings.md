@@ -22,6 +22,15 @@
 - Motion -> Reduce motion
 
 # Keyboard
+- Key repeat rate -> Fast
+- Delay until repeat -> Short
+- Input Sources -> Edit:
+    - Correct spelling automatically: off
+    - Capitalize words automatically: off
+    - Show inline predictive text: on
+    - Add period with double-space: off
+    - Use smart quotes and dashes: off
+
 ## Keyboard shortcuts
 - `Cmd + L` for launchpad
 
