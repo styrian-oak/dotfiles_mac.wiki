@@ -1,5 +1,8 @@
-# Desktop & dock
-- Automatically hide and show the dock
+# Desktop & Dock
+- Automatically hide and show the Dock
+- Minimized window animation: scale effect
+- Animate opening applications: off
+- Show suggested and recent apps in Dock: off
 
 ## Desktop & stage manager
 - Click wallpaper to reveal desktop -> Only in stage manager
