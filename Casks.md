@@ -10,6 +10,8 @@
 
 # Firefox
 - Change default search engine
+- Remove sidebar button from toolbar
+- Remove FF View from toolbar
 
 ## Extensions
 ### uBlock
