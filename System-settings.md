@@ -1,3 +1,12 @@
+# Bluetooth
+- Turn off (unless you're currently using it)
+
+# Network
+## Wi-Fi
+- Details:
+    - Private Wi-Fi address: Rotating
+    - Limit IP address tracking
+
 # Desktop & Dock
 - Automatically hide and show the Dock
 - Minimized window animation: scale effect
