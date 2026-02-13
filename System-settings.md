@@ -30,6 +30,11 @@
 - Full disk access -> Enable for Terminal
 - Enable FileVault
 
+## Lockdown Mode
+- Turn on
+    - This disables JavaScript and other features in Safari
+    - Turn it off if apps or features are not working
+
 # Displays
 - Night shift -> Schedule
 
