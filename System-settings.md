@@ -6,6 +6,12 @@
 - Details:
     - Private Wi-Fi address: Rotating
     - Limit IP address tracking
+## Firewall
+- Turn on
+- Options:
+    - Block all incoming connections
+        - This will break many services
+        - But macOS will (usually) prompt you to allow incoming connections for apps
 
 # Desktop & Dock
 - Automatically hide and show the Dock
