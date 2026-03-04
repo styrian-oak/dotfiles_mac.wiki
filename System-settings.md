@@ -26,6 +26,9 @@
 - Disable: Automatically rearrange spaces based on most recent use
 - Hot corners -> Disable all
 
+# Menu Bar
+- Battery -> Battery Options -> Show Percentage
+
 # Privacy & security
 - Full disk access -> Enable for Terminal
 - Enable FileVault
