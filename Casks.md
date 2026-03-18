@@ -2,8 +2,6 @@
 ## Adjust background color to Vim color scheme
 - Profiles -> Duplicate Basic profile
 - Select profile -> Background -> Color & Effects -> RGB sliders -> (28,28,28) for Gruvbox with hard contrast
----
-- Cursor: vertical bar
 
 # Finder
 - Settings:
