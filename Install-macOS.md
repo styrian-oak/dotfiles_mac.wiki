@@ -10,3 +10,6 @@
 - Touch ID -> Set up later
 - Choose your look -> Dark
 - Update Mac automatically -> Continue (i.e. yes)
+
+---
+- Enable FileVault
