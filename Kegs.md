@@ -58,3 +58,10 @@ gpg-connect-agent reloadagent /bye
 - Once you have added a new plugin, restart Vim and enter `:PlugInstall`
 - `:PlugUpdate` updates or installs the plugins on the list
 - `:PlugClean` deletes plugins that are no longer on the list
+
+# Boot.dev CLI
+- Boot.dev CLI was installed in the default `GOBIN` directory with:
+```
+go install github.com/bootdotdev/bootdev@latest
+```
+- Next, the `GOBIN` directory (where `go` installs programs) must be added to the PATH
