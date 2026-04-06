@@ -14,7 +14,6 @@
         - But macOS will (usually) prompt you to allow incoming connections for apps
 
 # Desktop & Dock
-- Automatically hide and show the Dock
 - Minimized window animation: scale effect
 - Animate opening applications: off
 - Show suggested and recent apps in Dock: off
@@ -31,7 +30,6 @@
 
 # Privacy & security
 - Full disk access -> Enable for Terminal
-- Enable FileVault
 
 ## Lockdown Mode
 - Turn on
