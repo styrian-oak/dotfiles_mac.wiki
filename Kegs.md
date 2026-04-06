@@ -65,5 +65,6 @@ gpg-connect-agent reloadagent /bye
 go install github.com/bootdotdev/bootdev@latest
 ```
 - Next, the `GOBIN` directory (where `go` installs programs) must be added to the PATH
+- To upgrade: `bootdev upgrade`
 - The default config file is located at `~/.bootdev.yaml`
     - If you want to undo changes you've made to settings, just delete the config; the program will regenerate it ([see](https://github.com/bootdotdev/bootdev?tab=readme-ov-file#troubleshooting-the-config))
