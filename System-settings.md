@@ -53,7 +53,7 @@
     - Use smart quotes and dashes: off
 
 ## Keyboard shortcuts
-- `Cmd + L` for launchpad
+- `Cmd + L` for Spotlight -> show apps
 
 ## Customize modifier keys
 - Caps Lock -> Escape
