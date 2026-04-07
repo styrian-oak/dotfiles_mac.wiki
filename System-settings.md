@@ -32,7 +32,7 @@
 - Full disk access -> Enable for Terminal
 
 ## Lockdown Mode
-- Turn off (needed for eduroam)
+- Turn *off* (needed for eduroam)
     - This disables JavaScript and other features in Safari
     - Turn it off if apps or features are not working
 
