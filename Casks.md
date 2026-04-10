@@ -17,6 +17,8 @@
 - Remove FF View from toolbar
 
 ## Extensions
+- Install LeechBlock NG
+
 ### uBlock
 - Choose a [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
 - [Enable](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) `AdGuard URL Tracking Protection` (Filter lists -> Privacy)
