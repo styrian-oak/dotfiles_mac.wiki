@@ -45,3 +45,7 @@
 - Every time there is a new Arkenfox version or you change `user-overrides.js`, you must run `updater.sh` and `prefsCleaner.sh` (with FF closed)
 - Subscribe to Arkenfox's RSS feed
 - Don't wait on Arkenfox to update FF
+
+# IntelliJ
+- Increase font size for interface and editor
+- Install `IdeaVim` via the Marketplace
