@@ -70,4 +70,5 @@ go install github.com/bootdotdev/bootdev@latest
     - If you want to undo changes you've made to settings, just delete the config; the program will regenerate it ([see](https://github.com/bootdotdev/bootdev?tab=readme-ov-file#troubleshooting-the-config))
 
 # GitHub CLI
+- *Reinstall using Boot.dev guide*
 - When I signed in to `gh` with my GitHub account, I selected SSH
