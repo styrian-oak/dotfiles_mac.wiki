@@ -1,15 +1,14 @@
 - Transfer your data to this Mac -> Set up as new
 - Accessibility -> Not now
 - Create a Mac account -> Don't allow password to be reset by Apple account
-- Sign in to your Apple account -> Set up later
+- Apple ID: Sign in later in settings
+- Age rating: adult
 - Disable location services
 - Analytics -> Disable everything
 - Screen time -> Set up later
-- Apple intelligence -> Set up later
+- Apple Intelligence: skip
+- FileVault: enable (write down key)
 - Disable Siri
 - Touch ID -> Set up later
 - Choose your look -> Dark
 - Update Mac automatically -> Continue (i.e. yes)
-
----
-- Enable FileVault
