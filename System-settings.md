@@ -30,6 +30,7 @@
 
 # Privacy & security
 - Full disk access -> Enable for Terminal
+- Apple Intelligence report: off
 
 ## Lockdown Mode
 - Turn *off* (needed for eduroam)
