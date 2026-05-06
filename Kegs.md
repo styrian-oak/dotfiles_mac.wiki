@@ -72,3 +72,11 @@ go install github.com/bootdotdev/bootdev@latest
 # GitHub CLI
 - *Reinstall using Boot.dev guide*
 - When I signed in to `gh` with my GitHub account, I selected SSH
+
+# uv
+- Virtual environments (venv) isolate Python projects and their dependencies from the rest of the system
+- `uv init project_name` 
+- `cd project_name`
+- `uv venv` (create a new venv)
+- `source .venv/bin/activate` to activate the venv
+- `uv add dependency_name` to install a library
