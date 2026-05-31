@@ -15,13 +15,14 @@
 - Change default search engine
 - Remove sidebar button from toolbar
 - Remove FF View from toolbar
+- Remove VPN from toolbar
 
 ## Extensions
 - Install LeechBlock NG
 
 ### uBlock
 - Choose a [blocking mode](https://github.com/gorhill/uBlock/wiki/Blocking-mode)
-- [Enable](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) `AdGuard URL Tracking Protection` (Filter lists -> Privacy)
+- [Enable](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) `AdGuard/uBO - URL Tracking Protection` (Filter lists -> Privacy)
 - Enable `EasyList/uBO - Cookie Notices`
 
 ## Arkenfox
