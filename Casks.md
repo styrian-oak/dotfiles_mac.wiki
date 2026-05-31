@@ -49,4 +49,4 @@
 
 # IntelliJ
 - Increase font size for interface and editor
-- Install Scala and IdeaVim via Marketplace
+- Install IdeaVim via Marketplace
