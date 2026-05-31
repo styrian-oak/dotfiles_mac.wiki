@@ -49,4 +49,4 @@
 
 # IntelliJ
 - Increase font size for interface and editor
-- Install IdeaVim via Marketplace
+- Install IdeaVim and GitHub Copilot via Marketplace
