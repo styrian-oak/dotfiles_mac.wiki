@@ -50,3 +50,4 @@
 # IntelliJ
 - Increase font size for interface and editor
 - Install IdeaVim and GitHub Copilot via Marketplace
+- Settings -> Editor -> Inspections -> Proofreading -> turn off Spelling
