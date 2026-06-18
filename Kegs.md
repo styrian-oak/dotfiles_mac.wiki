@@ -80,3 +80,18 @@ go install github.com/bootdotdev/bootdev@latest
 - `uv venv` (create a new venv)
 - `source .venv/bin/activate` to activate the venv
 - `uv add dependency_name` to install a library
+
+# Maven
+- create a new Maven project
+```sh
+mvn archetype:generate \
+  -DgroupId=berlin.tu.eecs \
+  -DartifactId=as_abgabe2 \
+  -DarchetypeArtifactId=maven-archetype-quickstart \
+  -DarchetypeVersion=1.5 \
+  -DinteractiveMode=false
+```
+- Sources:
+https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
+https://www.freecodecamp.org/news/how-to-get-started-with-maven-36851d8cfd96
+https://www.baeldung.com/maven
