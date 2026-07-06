@@ -95,3 +95,12 @@ mvn archetype:generate \
 https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
 https://www.freecodecamp.org/news/how-to-get-started-with-maven-36851d8cfd96
 https://www.baeldung.com/maven
+
+# basictex (md to pdf)
+Sym link executable to a directory already in the PATH
+
+```
+ln -s -v /Library/TeX/texbin/pdflatex /opt/homebrew/bin/pdflatex
+```
+
+[Source](https://gist.github.com/ilessing/7ff705de0f594510e463146762cef779)
